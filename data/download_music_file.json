@@ -9166,5 +9166,106 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L081",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "ドライフラワー",
+				"singer": "優里",
+				"lyrics_composition": "優里",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=443s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "きみの て",
+				"singer": "Every Little Thing",
+				"lyrics_composition": "持田香織,HIKARI",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=1034s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "第六感",
+				"singer": "Reol",
+				"lyrics_composition": "Reol,Giga,ギガP",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=1547s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "コネクト",
+				"singer": "ClariS",
+				"lyrics_composition": "渡辺翔",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=2240s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "Calc.",
+				"singer": "初音ミク",
+				"lyrics_composition": "ジミーサムP,OneRoom",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=2822s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "Believe(玉置成実)",
+				"singer": "玉置成実",
+				"lyrics_composition": "西尾佐栄子,あおい吉勇",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=3393s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "泪のムコウ",
+				"singer": "ステレオポニー",
+				"lyrics_composition": "AIMI",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=3812s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "消せない罪",
+				"singer": "北出菜奈",
+				"lyrics_composition": "北出菜奈,西川進",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=4777s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "とくべチュ、して",
+				"singer": "＝LOVE",
+				"lyrics_composition": "指原莉乃,浦島健太,菊池博人",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=5618s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "夜もすがら君想ふ",
+				"singer": "GUMI",
+				"lyrics_composition": "TOKOTOKO,西沢さんP",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=6164s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S011",
+				"title": "白い雪のプリンセスは",
+				"singer": "初音ミク",
+				"lyrics_composition": "のぼる↑",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=6767s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S012",
+				"title": "ロミオとシンデレラ",
+				"singer": "初音ミク",
+				"lyrics_composition": "doriko,きりたんP",
+				"url": "https://youtu.be/Y0cBNqECpCk&t=7435s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
