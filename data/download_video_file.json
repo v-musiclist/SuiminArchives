@@ -510,5 +510,13 @@
 		"video_url": "https://www.nicovideo.jp/watch/sm46503685",
 		"video_image": "https://nicovideo.cdn.nimg.jp/thumbnails/46503685/46503685.5383913.L",
 		"video_option": "通常"
+	},
+	{
+		"video_id": "V065",
+		"name": "またここで",
+		"video_setting": "youtube",
+		"video_url": "https://www.youtube.com/watch?v=Ptjyn1C6yZ8",
+		"video_image": "https://i.ytimg.com/vi/Ptjyn1C6yZ8/hqdefault.jpg",
+		"video_option": "通常"
 	}
 ]

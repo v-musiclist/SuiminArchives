@@ -2728,6 +2728,17 @@
 		"song_lyrics": "https://www.uta-net.com/song/42252/"
 	},
 	{
+		"song_title": "またここで",
+		"singer_name": "酔眠はやね",
+		"lyrics_composition_name": "桜せちょ",
+		"find_char": "またここで\n \n またここで \n 酔眠はやね \n 桜せちょ \n ",
+		"sing_count": 0,
+		"sing_url": "null",
+		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=またここで",
+		"sing_day": "70年01月01日",
+		"song_lyrics": "NULL"
+	},
+	{
 		"song_title": "マトリョシカ",
 		"singer_name": "初音ミク,GUMI",
 		"lyrics_composition_name": "ハチ,米津玄師",
