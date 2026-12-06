@@ -646,5 +646,13 @@
 		"live_text": "【 #歌枠 / #KARAOKE 】雨の日☔ゆる歌雑 #酔眠はやね",
 		"live_joy": false,
 		"live_image": "https://i.ytimg.com/vi/Y0cBNqECpCk/hq720.jpg"
+	},
+	{
+		"live_id": "L082",
+		"url": "https://youtu.be/asAltS2eis4",
+		"live_setting": "通常",
+		"live_text": "【 #歌枠 / #KARAOKE 】日曜のうたわく🌙 #酔眠はやね",
+		"live_joy": false,
+		"live_image": "https://i.ytimg.com/vi/asAltS2eis4/hq720.jpg"
 	}
 ]

@@ -9267,5 +9267,194 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L082",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "晩餐歌",
+				"singer": "tuki.",
+				"lyrics_composition": "tuki.",
+				"url": "https://youtu.be/asAltS2eis4&t=300s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "空色デイズ",
+				"singer": "中川翔子",
+				"lyrics_composition": "グミ,日向 めぐみ,meg rock,齋藤真也",
+				"url": "https://youtu.be/asAltS2eis4&t=773s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "とくべチュ、して",
+				"singer": "＝LOVE",
+				"lyrics_composition": "指原莉乃,浦島健太,菊池博人",
+				"url": "https://youtu.be/asAltS2eis4&t=1191s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "初恋サイダー",
+				"singer": "Buono!",
+				"lyrics_composition": "NOBE,しほり",
+				"url": "https://youtu.be/asAltS2eis4&t=1620s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "君の知らない物語",
+				"singer": "Supercell",
+				"lyrics_composition": "ryo",
+				"url": "https://youtu.be/asAltS2eis4&t=2080s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "ナイショの話",
+				"singer": "ClariS",
+				"lyrics_composition": "ryo",
+				"url": "https://youtu.be/asAltS2eis4&t=2686s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "甲賀忍法帖",
+				"singer": "陰陽座",
+				"lyrics_composition": "瞬火",
+				"url": "https://youtu.be/asAltS2eis4&t=3031s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "メランコリック",
+				"singer": "鏡音リン",
+				"lyrics_composition": "Junky",
+				"url": "https://youtu.be/asAltS2eis4&t=3610s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "Believe(玉置成実)",
+				"singer": "玉置成実",
+				"lyrics_composition": "西尾佐栄子,あおい吉勇",
+				"url": "https://youtu.be/asAltS2eis4&t=3997s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "君は僕に似ている",
+				"singer": "See-Saw",
+				"lyrics_composition": "石川智晶,梶浦由記",
+				"url": "https://youtu.be/asAltS2eis4&t=4444s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S011",
+				"title": "ジョジョ 〜その血の運命〜",
+				"singer": "富永TOMMY弘明",
+				"lyrics_composition": "藤林聖子,田中公平",
+				"url": "https://youtu.be/asAltS2eis4&t=4920s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S012",
+				"title": "またここで",
+				"singer": "酔眠はやね",
+				"lyrics_composition": "桜せちょ",
+				"url": "https://youtu.be/asAltS2eis4&t=5509s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S013",
+				"title": "ray",
+				"singer": "BUMP OF CHICKEN",
+				"lyrics_composition": "藤原基央",
+				"url": "https://youtu.be/asAltS2eis4&t=6060s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S014",
+				"title": "Calc.",
+				"singer": "初音ミク",
+				"lyrics_composition": "ジミーサムP,OneRoom",
+				"url": "https://youtu.be/asAltS2eis4&t=6679s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S015",
+				"title": "晴る",
+				"singer": "ヨルシカ",
+				"lyrics_composition": "n-buna,ナブナ",
+				"url": "https://youtu.be/asAltS2eis4&t=7372s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S016",
+				"title": "ハロ／ハワユ",
+				"singer": "初音ミク",
+				"lyrics_composition": "ナノウ,月面,コヤマヒデカズ",
+				"url": "https://youtu.be/asAltS2eis4&t=7869s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S017",
+				"title": "祝福",
+				"singer": "YOASOBI",
+				"lyrics_composition": "Ayase",
+				"url": "https://youtu.be/asAltS2eis4&t=8272s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S018",
+				"title": "星間飛行",
+				"singer": "中島愛",
+				"lyrics_composition": "松本隆,菅野よう子",
+				"url": "https://youtu.be/asAltS2eis4&t=8648s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S019",
+				"title": "トライアングラー",
+				"singer": "坂本真綾",
+				"lyrics_composition": "Gabriela Robin,菅野よう子",
+				"url": "https://youtu.be/asAltS2eis4&t=8986s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S020",
+				"title": "地球最後の告白を",
+				"singer": "GUMI",
+				"lyrics_composition": "kemu,堀江晶太,中村イネ",
+				"url": "https://youtu.be/asAltS2eis4&t=9342s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S021",
+				"title": "God knows...",
+				"singer": "涼宮ハルヒ",
+				"lyrics_composition": "畑亜貴,神前暁",
+				"url": "https://youtu.be/asAltS2eis4&t=9714s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S022",
+				"title": "コイスルオトメ",
+				"singer": "いきものがかり",
+				"lyrics_composition": "水野良樹",
+				"url": "https://youtu.be/asAltS2eis4&t=10063s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S023",
+				"title": "カタオモイ",
+				"singer": "Aimer",
+				"lyrics_composition": "内澤崇仁",
+				"url": "https://youtu.be/asAltS2eis4&t=10428s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
