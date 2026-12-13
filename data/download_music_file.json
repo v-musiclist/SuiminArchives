@@ -9456,5 +9456,130 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L083",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "打上花火",
+				"singer": "DAOKO",
+				"lyrics_composition": "米津玄師 ",
+				"url": "https://youtu.be/5ArKG8heFy8&t=283s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "高嶺の花子さん",
+				"singer": "back number",
+				"lyrics_composition": "清水依与吏",
+				"url": "https://youtu.be/5ArKG8heFy8&t=752s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "secret base〜君がくれたもの〜",
+				"singer": "ZONE",
+				"lyrics_composition": "町田紀彦",
+				"url": "https://youtu.be/5ArKG8heFy8&t=1260s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "少女レイ",
+				"singer": "初音ミク",
+				"lyrics_composition": "みきとP,愛島",
+				"url": "https://youtu.be/5ArKG8heFy8&t=1719s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "点描の唄",
+				"singer": "大森元貴,井上苑子",
+				"lyrics_composition": "大森元貴",
+				"url": "https://youtu.be/5ArKG8heFy8&t=2177s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "白い雪のプリンセスは",
+				"singer": "初音ミク",
+				"lyrics_composition": "のぼる↑",
+				"url": "https://youtu.be/5ArKG8heFy8&t=2716s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "Snow halation",
+				"singer": "μ's",
+				"lyrics_composition": "畑亜貴,山田高弘",
+				"url": "https://youtu.be/5ArKG8heFy8&t=3163s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "鳥の詩",
+				"singer": "Lia",
+				"lyrics_composition": "麻枝准,折戸伸治",
+				"url": "https://youtu.be/5ArKG8heFy8&t=3698s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "なぜ？謎？！ANSWER",
+				"singer": "熊田茜音,増井優花",
+				"lyrics_composition": "青木久美子,ハマダコウキ",
+				"url": "https://youtu.be/5ArKG8heFy8&t=4327s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "モニタリング",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/5ArKG8heFy8&t=5029s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S011",
+				"title": "ずうっといっしょ！",
+				"singer": "こんにちは谷田さん,キタニタツヤ,はるまきごはん",
+				"lyrics_composition": "こんにちは谷田さん,キタニタツヤ,はるまきごはん",
+				"url": "https://youtu.be/5ArKG8heFy8&t=5536s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S012",
+				"title": "POP IN 2",
+				"singer": "ルビー,有馬かな,MEMちょ",
+				"lyrics_composition": "久下真音,つむぎしゃち",
+				"url": "https://youtu.be/5ArKG8heFy8&t=5806s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S013",
+				"title": "アイドル",
+				"singer": "YOASOBI",
+				"lyrics_composition": "Ayase",
+				"url": "https://youtu.be/5ArKG8heFy8&t=6125s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S014",
+				"title": "抜錨",
+				"singer": "巡音ルカ",
+				"lyrics_composition": "ナナホシ管弦楽団,岩見 陸,モナカ",
+				"url": "https://youtu.be/5ArKG8heFy8&t=6536s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S015",
+				"title": "アスノヨゾラ哨戒班",
+				"singer": "IA",
+				"lyrics_composition": "Orangestar,蜜柑星P",
+				"url": "https://youtu.be/5ArKG8heFy8&t=6825s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
