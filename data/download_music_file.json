@@ -9581,5 +9581,210 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L084",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "たぶん",
+				"singer": "YOASOBI",
+				"lyrics_composition": "Ayase",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=401s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "ハルカ",
+				"singer": "YOASOBI",
+				"lyrics_composition": "Ayase",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=792s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "ただ君に晴れ",
+				"singer": "ヨルシカ",
+				"lyrics_composition": "n-buna,ナブナ",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=1141s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "可愛いあの子が気にゐらない",
+				"singer": "なるみや",
+				"lyrics_composition": "なるみや",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=1520s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "リードコントロール",
+				"singer": "なるみや",
+				"lyrics_composition": "なるみや",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=1889s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "ラピスラズリ",
+				"singer": "藍井エイル",
+				"lyrics_composition": "Eir,加藤裕介",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=2105s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "劇薬中毒",
+				"singer": "＝LOVE",
+				"lyrics_composition": "指原莉乃,齋藤奏太",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=2564s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "ダーリン(須田景凪)",
+				"singer": "重音テト",
+				"lyrics_composition": "バルーン,須田景凪",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=3222s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "Bunny Girl",
+				"singer": "AKASAKI",
+				"lyrics_composition": "AKASAKI",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=3473s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "ラビットホール",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=3699s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S011",
+				"title": "裏表ラバーズ",
+				"singer": "初音ミク",
+				"lyrics_composition": "wowaka,現実逃避P",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=4089s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S012",
+				"title": "地球最後の告白を",
+				"singer": "GUMI",
+				"lyrics_composition": "kemu,堀江晶太,中村イネ",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=4219s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S013",
+				"title": "天ノ弱",
+				"singer": "GUMI",
+				"lyrics_composition": "164",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=4591s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S014",
+				"title": "アスノヨゾラ哨戒班",
+				"singer": "IA",
+				"lyrics_composition": "Orangestar,蜜柑星P",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=4919s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S015",
+				"title": "ルカルカ★ナイトフィーバー",
+				"singer": "巡音ルカ",
+				"lyrics_composition": "samfree",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=5242s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S016",
+				"title": "ミキミキ★ロマンティックナイト",
+				"singer": "miki",
+				"lyrics_composition": "samfree",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=5618s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S017",
+				"title": "メグメグ☆ファイアーエンドレスナイト",
+				"singer": "GUMI",
+				"lyrics_composition": "samfree",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=5916s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S018",
+				"title": "リリリリ★バーニングナイト",
+				"singer": "Lily",
+				"lyrics_composition": "samfree",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=6225s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S019",
+				"title": "スイートマジック",
+				"singer": "ろん",
+				"lyrics_composition": "Junky",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=6701s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S020",
+				"title": "妄想感傷代償連盟",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=7233s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S021",
+				"title": "トリノコシティ",
+				"singer": "初音ミク",
+				"lyrics_composition": "40㍍P,40mP,虎次朗,イナメトオル",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=7665s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S022",
+				"title": "Booo!",
+				"singer": "音街ウナ",
+				"lyrics_composition": "TOKOTOKO,西沢さんP",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=8108s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S023",
+				"title": "儚くも永久のカナシ",
+				"singer": "UVERworld",
+				"lyrics_composition": "TAKUYA∞,克哉,TAKUYA∞",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=8429s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S024",
+				"title": "Believe(玉置成実)",
+				"singer": "玉置成実",
+				"lyrics_composition": "西尾佐栄子,あおい吉勇",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=8743s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S025",
+				"title": "空色デイズ",
+				"singer": "中川翔子",
+				"lyrics_composition": "グミ,日向 めぐみ,meg rock,齋藤真也",
+				"url": "https://youtu.be/E6qgSAoyOZ0&t=9508s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
