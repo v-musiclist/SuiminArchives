@@ -662,5 +662,13 @@
 		"live_text": "【 #歌枠 / #KARAOKE 】日曜のうたわく🌙 #酔眠はやね",
 		"live_joy": false,
 		"live_image": "https://i.ytimg.com/vi/5ArKG8heFy8/hq720.jpg"
+	},
+	{
+		"live_id": "L084",
+		"url": "https://youtu.be/E6qgSAoyOZ0",
+		"live_setting": "通常",
+		"live_text": "【 #歌枠 / #KARAOKE 】日曜のうたわく🌙初見さん歓迎 #酔眠はやね",
+		"live_joy": false,
+		"live_image": "https://i.ytimg.com/vi/E6qgSAoyOZ0/hq720.jpg"
 	}
 ]
