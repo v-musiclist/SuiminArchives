@@ -9786,5 +9786,298 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L085",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "シリョクケンサ",
+				"singer": "GUMI",
+				"lyrics_composition": "40㍍P,40mP,虎次朗,イナメトオル",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=244s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "グッバイ宣言",
+				"singer": "flower",
+				"lyrics_composition": "Chinozo,ひきこもりP",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=746s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "ローリンガール",
+				"singer": "初音ミク",
+				"lyrics_composition": "wowaka,現実逃避P",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=1116s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "炉心融解",
+				"singer": "鏡音リン",
+				"lyrics_composition": "kuma（alfred）,iroha,胃痛P",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=1404s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "メルト",
+				"singer": "初音ミク",
+				"lyrics_composition": "ryo",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=1956s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "1925",
+				"singer": "初音ミク",
+				"lyrics_composition": "とみー,T-POCKET,冨田悠斗,ショコラビット",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=2395s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "心拍数♯0822",
+				"singer": "初音ミク",
+				"lyrics_composition": "蝶々P,papiyon",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=2728s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "え？あぁ、そう。",
+				"singer": "初音ミク",
+				"lyrics_composition": "蝶々P,papiyon",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=3188s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "magnet",
+				"singer": "巡音ルカ,初音ミク",
+				"lyrics_composition": "湊貴大,流星P,minato",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=3487s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "ワールドイズマイン",
+				"singer": "初音ミク",
+				"lyrics_composition": "ryo",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=3891s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S011",
+				"title": "マトリョシカ",
+				"singer": "初音ミク,GUMI",
+				"lyrics_composition": "ハチ,米津玄師",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=4374s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S012",
+				"title": "テトリス",
+				"singer": "重音テト",
+				"lyrics_composition": "柊マグネタイト,磁鉄鉱P,薩摩P",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=4778s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S013",
+				"title": "Calc.",
+				"singer": "初音ミク",
+				"lyrics_composition": "ジミーサムP,OneRoom",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=5125s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S014",
+				"title": "白い雪のプリンセスは",
+				"singer": "初音ミク",
+				"lyrics_composition": "のぼる↑",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=5492s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S015",
+				"title": "ロミオとシンデレラ",
+				"singer": "初音ミク",
+				"lyrics_composition": "doriko,きりたんP",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=5844s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S016",
+				"title": "ハッピーシンセサイザ",
+				"singer": "巡音ルカ,GUMI",
+				"lyrics_composition": "Easy Pop",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=6186s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S017",
+				"title": "ブラック★ロックシューター",
+				"singer": "初音ミク",
+				"lyrics_composition": "ryo",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=6728s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S018",
+				"title": "ダイダイダイダイダイキライ",
+				"singer": "初音ミク,重音テト",
+				"lyrics_composition": "雨良,Amala",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=7168s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S019",
+				"title": "フォニイ",
+				"singer": "可不",
+				"lyrics_composition": "ツミキ",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=7441s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S020",
+				"title": "モニタリング",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=7790s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S021",
+				"title": "千本桜",
+				"singer": "初音ミク",
+				"lyrics_composition": "黒うさP",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=8121s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S022",
+				"title": "弱虫モンブラン",
+				"singer": "GUMI",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=8564s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S023",
+				"title": "モザイクロール",
+				"singer": "GUMI",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=8922s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S024",
+				"title": "二息歩行",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=9300s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S025",
+				"title": "右肩の蝶",
+				"singer": "鏡音リン",
+				"lyrics_composition": "水野悠良,のりP",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=9832s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S026",
+				"title": "メランコリック",
+				"singer": "鏡音リン",
+				"lyrics_composition": "Junky",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=10193s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S027",
+				"title": "からくりピエロ",
+				"singer": "初音ミク",
+				"lyrics_composition": "40㍍P,40mP,虎次朗,イナメトオル",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=10508s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S028",
+				"title": "夜もすがら君想ふ",
+				"singer": "GUMI",
+				"lyrics_composition": "TOKOTOKO,西沢さんP",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=10840s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S029",
+				"title": "悪ノ召使",
+				"singer": "鏡音レン,鏡音リン",
+				"lyrics_composition": "悪ノP,mothy",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=11242s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S030",
+				"title": "ラヴィ",
+				"singer": "鏡音レン",
+				"lyrics_composition": "すりぃ",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=11731s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S031",
+				"title": "いーあるふぁんくらぶ",
+				"singer": "GUMI,鏡音リン",
+				"lyrics_composition": "みきとP,愛島",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=12057s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S032",
+				"title": "アイデンティティ",
+				"singer": "宵崎奏,初音ミク",
+				"lyrics_composition": "Kanaria",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=12401s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S033",
+				"title": "少女レイ",
+				"singer": "初音ミク",
+				"lyrics_composition": "みきとP,愛島",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=12782s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S034",
+				"title": "吉原ラメント",
+				"singer": "重音テト",
+				"lyrics_composition": "亜沙",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=13202s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S035",
+				"title": "Just Be Friends",
+				"singer": "巡音ルカ",
+				"lyrics_composition": "Dixie Flatline",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=13496s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S036",
+				"title": "ヴァンパイア",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/iRrVbNL8hmU&t=14048s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
