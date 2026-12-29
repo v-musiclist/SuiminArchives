@@ -478,6 +478,19 @@
     return match ? Number(match[1]) : 0;
   };
 
+  const getVideoId = (url) => {
+    const match = String(url || "").match(/(?:youtu\.be\/|[?&]v=)([A-Za-z0-9_-]+)/);
+    return match ? match[1] : "";
+  };
+
+  const getSongYear = (singDay) => {
+    const match = String(singDay || "").match(/^(\d{2,4})年/);
+    if (!match) return null;
+
+    const year = Number(match[1]);
+    return year < 100 ? 2000 + year : year;
+  };
+
   const getSongIdNumber = (songId) => {
     const match = String(songId).match(/(\d+)/);
     return match ? Number(match[1]) : 0;
@@ -596,39 +609,35 @@
         loadLiveData(),
         loadSongData(),
       ]);
-      const getVideoId = (url) => {
-        const match = String(url || "").match(/(?:youtu\.be\/|[?&]v=)([A-Za-z0-9_-]+)/);
-        return match ? match[1] : "";
-      };
-      const first2026Live = lives
-        .filter((live) => /2026/.test(String(live?.live_text || "")))
-        .sort((a, b) => getLiveIdNumber(a?.live_id) - getLiveIdNumber(b?.live_id))[0];
+      const liveIdByVideoId = new Map(
+        lives.map((live) => [getVideoId(live?.url), String(live?.live_id || "").trim()])
+      );
       const liveIdsWith2026Songs = new Set(
         songs
-          .filter((song) => /^26年/.test(String(song?.sing_day || "")))
-          .map((song) => getVideoId(song?.sing_url))
-          .filter(Boolean)
-          .map((videoId) => lives.find((live) => getVideoId(live?.url) === videoId)?.live_id)
+          .filter((song) => getSongYear(song?.sing_day) === 2026)
+          .map((song) => liveIdByVideoId.get(getVideoId(song?.sing_url)))
           .filter(Boolean)
       );
       const liveNumbersWith2026Songs = [...liveIdsWith2026Songs]
         .map(getLiveIdNumber)
         .filter((liveNumber) => liveNumber > 0);
-      const first2026LiveId = getLiveIdNumber(first2026Live?.live_id) || 38;
-      const last2026LiveId = liveNumbersWith2026Songs.length
+      const first2026LiveNumber = liveNumbersWith2026Songs.length
+        ? Math.min(...liveNumbersWith2026Songs)
+        : 0;
+      const last2026LiveNumber = liveNumbersWith2026Songs.length
         ? Math.max(...liveNumbersWith2026Songs)
-        : 84;
+        : 0;
 
       const songStats = new Map();
       const songMasterByTitle = new Map(
         songs
-          .filter((song) => /^26年/.test(String(song?.sing_day || "")))
+          .filter((song) => getSongYear(song?.sing_day) === 2026)
           .map((song) => [String(song?.song_title || "").trim(), song])
       );
       music
         .filter((live) => {
           const liveNumber = getLiveIdNumber(live?.live_id);
-          return liveNumber >= first2026LiveId && liveNumber <= last2026LiveId;
+          return liveNumber >= first2026LiveNumber && liveNumber <= last2026LiveNumber;
         })
         .forEach((live) => {
           (live?.songs || []).forEach((song) => {
