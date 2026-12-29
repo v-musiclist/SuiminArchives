@@ -468,6 +468,8 @@
   let omakeSortDateState = "default";
   let omakeSortPriority = [];
   let songDataPromise = null;
+  let musicDataPromise = null;
+  let liveDataPromise = null;
   let cachedOmikuji = null;
   let hasDrawnOmikuji = false;
 
@@ -547,6 +549,38 @@
     return songDataPromise;
   };
 
+  const loadMusicData = async () => {
+    if (!musicDataPromise) {
+      musicDataPromise = fetch("./data/download_music_file.json")
+        .then((response) => {
+          if (!response.ok) throw new Error("ライブセットリストを読み込めませんでした");
+          return response.json();
+        })
+        .then((music) => Array.isArray(music) ? music : [])
+        .catch((error) => {
+          musicDataPromise = null;
+          throw error;
+        });
+    }
+    return musicDataPromise;
+  };
+
+  const loadLiveData = async () => {
+    if (!liveDataPromise) {
+      liveDataPromise = fetch("./data/download_live_file.json")
+        .then((response) => {
+          if (!response.ok) throw new Error("ライブデータを読み込めませんでした");
+          return response.json();
+        })
+        .then((lives) => Array.isArray(lives) ? lives : [])
+        .catch((error) => {
+          liveDataPromise = null;
+          throw error;
+        });
+    }
+    return liveDataPromise;
+  };
+
   let secretRankingLoaded = false;
   const loadSecretRanking = async () => {
     const list = document.getElementById("secretSongList");
@@ -557,17 +591,74 @@
     secretRankingLoaded = true;
 
     try {
-      const songs = await loadSongData();
-      const rankedSongs = songs
-        .filter((song) => /^26年/.test(String(song?.sing_day || "")))
+      const [music, lives, songs] = await Promise.all([
+        loadMusicData(),
+        loadLiveData(),
+        loadSongData(),
+      ]);
+      const getVideoId = (url) => {
+        const match = String(url || "").match(/(?:youtu\.be\/|[?&]v=)([A-Za-z0-9_-]+)/);
+        return match ? match[1] : "";
+      };
+      const first2026Live = lives
+        .filter((live) => /2026/.test(String(live?.live_text || "")))
+        .sort((a, b) => getLiveIdNumber(a?.live_id) - getLiveIdNumber(b?.live_id))[0];
+      const liveIdsWith2026Songs = new Set(
+        songs
+          .filter((song) => /^26年/.test(String(song?.sing_day || "")))
+          .map((song) => getVideoId(song?.sing_url))
+          .filter(Boolean)
+          .map((videoId) => lives.find((live) => getVideoId(live?.url) === videoId)?.live_id)
+          .filter(Boolean)
+      );
+      const liveNumbersWith2026Songs = [...liveIdsWith2026Songs]
+        .map(getLiveIdNumber)
+        .filter((liveNumber) => liveNumber > 0);
+      const first2026LiveId = getLiveIdNumber(first2026Live?.live_id) || 38;
+      const last2026LiveId = liveNumbersWith2026Songs.length
+        ? Math.max(...liveNumbersWith2026Songs)
+        : 84;
+
+      const songStats = new Map();
+      const songMasterByTitle = new Map(
+        songs
+          .filter((song) => /^26年/.test(String(song?.sing_day || "")))
+          .map((song) => [String(song?.song_title || "").trim(), song])
+      );
+      music
+        .filter((live) => {
+          const liveNumber = getLiveIdNumber(live?.live_id);
+          return liveNumber >= first2026LiveId && liveNumber <= last2026LiveId;
+        })
+        .forEach((live) => {
+          (live?.songs || []).forEach((song) => {
+            const title = String(song?.title || "").trim();
+            if (!title) return;
+
+            const current = songStats.get(title) || {
+              song_title: title,
+              singer_name: song?.singer || "",
+              sing_count: 0,
+              sing_url: "",
+              sing_day: "",
+            };
+            current.sing_count += 1;
+            current.sing_url = String(song?.url || "").trim();
+            current.sing_day = songMasterByTitle.get(title)?.sing_day || "";
+            songStats.set(title, current);
+          });
+        });
+
+      const rankedSongs = [...songStats.values()]
         .sort((a, b) => {
           const countDiff = Number(b?.sing_count || 0) - Number(a?.sing_count || 0);
           if (countDiff) return countDiff;
-          return String(b?.sing_day || "").localeCompare(String(a?.sing_day || ""), "ja");
+          return String(a?.song_title || "").localeCompare(String(b?.song_title || ""), "ja");
         });
 
       if (summary) {
-        summary.textContent = `2026年に歌唱した曲 ${rankedSongs.length}曲を歌唱回数順に掲載`;
+        const totalSings = rankedSongs.reduce((sum, song) => sum + song.sing_count, 0);
+        summary.textContent = `2026年に歌唱した曲 ${rankedSongs.length}曲・${totalSings}回を歌唱回数順に掲載`;
       }
 
       list.innerHTML = rankedSongs.map((song, index) => {

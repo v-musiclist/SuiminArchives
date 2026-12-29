@@ -2522,6 +2522,7 @@ body:not(.no-anim) .brand__title:hover {
   color:var(--muted);
   font-size:12px;
   font-weight:700;
+  text-align:left;
 }
 .secret-ranking__row{
   position:relative;
@@ -2545,6 +2546,7 @@ body:not(.no-anim) .brand__title:hover {
 .secret-ranking__count{
   font-size:20px;
   font-weight:800;
+  text-align:left;
 }
 .secret-ranking__count small{
   margin-left:3px;
@@ -2554,6 +2556,7 @@ body:not(.no-anim) .brand__title:hover {
 .secret-ranking__date{
   color:var(--muted);
   font-size:13px;
+  text-align:left;
 }
 .secret-ranking__link{
   display:inline-flex;
