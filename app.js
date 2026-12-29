@@ -370,6 +370,8 @@
         return "omake";
       case "omikuji":
         return "omikuji";
+      case "secret":
+        return "secret";
       default:
         return "home";
     }
@@ -389,6 +391,8 @@
         return "#omake";
       case "omikuji":
         return "#omikuji";
+      case "secret":
+        return "#secret";
       default:
         return "#home";
     }
@@ -421,8 +425,16 @@
     });
   });
 
+  document.getElementById("secretBrand")?.addEventListener("click", () => {
+    setActivePage("secret", { updateHash: true });
+    loadSecretRanking();
+  });
+
   const navigateToHash = () => {
     setActivePage(window.location.hash);
+    if (hashToTabName(window.location.hash) === "secret") {
+      setTimeout(() => loadSecretRanking(), 0);
+    }
   };
 
   window.addEventListener("hashchange", navigateToHash);
@@ -533,6 +545,64 @@
     }
 
     return songDataPromise;
+  };
+
+  let secretRankingLoaded = false;
+  const loadSecretRanking = async () => {
+    const list = document.getElementById("secretSongList");
+    const summary = document.getElementById("secretPageSummary");
+    if (!list) return;
+
+    if (secretRankingLoaded) return;
+    secretRankingLoaded = true;
+
+    try {
+      const songs = await loadSongData();
+      const rankedSongs = songs
+        .filter((song) => /^26年/.test(String(song?.sing_day || "")))
+        .sort((a, b) => {
+          const countDiff = Number(b?.sing_count || 0) - Number(a?.sing_count || 0);
+          if (countDiff) return countDiff;
+          return String(b?.sing_day || "").localeCompare(String(a?.sing_day || ""), "ja");
+        });
+
+      if (summary) {
+        summary.textContent = `2026年に歌唱した曲 ${rankedSongs.length}曲を歌唱回数順に掲載`;
+      }
+
+      list.innerHTML = rankedSongs.map((song, index) => {
+        const rank = rankedSongs.findIndex((rankedSong) =>
+          Number(rankedSong?.sing_count || 0) === Number(song?.sing_count || 0)
+        ) + 1;
+        const rankClass = rank === 1
+          ? " secret-ranking__row--rank1"
+          : rank === 2
+            ? " secret-ranking__row--rank2"
+            : rank === 3
+              ? " secret-ranking__row--rank3"
+              : rank <= 10
+                ? " secret-ranking__row--top10"
+                : "";
+        const url = String(song?.sing_url || "").trim();
+        const urlMarkup = url
+          ? `<a class="secret-ranking__link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">曲を聞く</a>`
+          : '<span class="secret-ranking__no-url">URLなし</span>';
+
+        return `
+          <article class="secret-ranking__row${rankClass}">
+            <div class="secret-ranking__rank">${rank}</div>
+            <div class="secret-ranking__title">${escapeHtml(song?.song_title || "曲名未登録")}</div>
+            <div class="secret-ranking__count">${escapeHtml(String(song?.sing_count || 0))}<small>回</small></div>
+            <div class="secret-ranking__date">${escapeHtml(song?.sing_day || "")}</div>
+            <div class="secret-ranking__url">${urlMarkup}</div>
+          </article>
+        `;
+      }).join("");
+    } catch (error) {
+      secretRankingLoaded = false;
+      if (summary) summary.textContent = "曲データを読み込めませんでした";
+      list.innerHTML = '<p class="secret-ranking__error">曲データを読み込めませんでした</p>';
+    }
   };
 
   const getLocalDateKey = () => {

@@ -12,10 +12,10 @@
   <div display="flex">
     <div>
       <header class="topbar">
-    <div class="brand">
+    <button class="brand" id="secretBrand" type="button" aria-label="SuiminArchives">
       <div class="brand__title" id="siteTitle"></div>
       <div class="brand__sub" id="siteSub"></div>
-    </div>
+    </button>
 
   <div class="actions">
     <!-- SNS（PC表示用） -->
@@ -216,6 +216,25 @@
             <div class="omikuji-song-list" id="randomSongList" aria-live="polite"></div>
           </section>
         </div>
+      </div>
+    </section>
+
+    <!-- 秘密ページ（brandからのみ開く） -->
+    <section class="page secret-page" data-page="secret" id="secretPage">
+      <div class="secret-page__hero">
+        <div class="secret-page__eyebrow">2026 YEAR IN SONG</div>
+        <h1>2026年に歌った曲</h1>
+        <p id="secretPageSummary">読み込み中...</p>
+      </div>
+      <div class="secret-ranking">
+        <div class="secret-ranking__header" aria-hidden="true">
+          <span>順位</span>
+          <span>曲名</span>
+          <span>歌唱回数</span>
+          <span>最終歌唱</span>
+          <span>URL</span>
+        </div>
+        <div id="secretSongList" aria-live="polite">読み込み中...</div>
       </div>
     </section>
   </main>
