@@ -496,6 +496,73 @@
     return match ? Number(match[1]) : 0;
   };
 
+  const getYearLiveRange = (year, lives, songs) => {
+    const normalizedYear = Number(year);
+    const liveIdByVideoId = new Map(
+      (Array.isArray(lives) ? lives : []).map((live) => [
+        getVideoId(live?.url),
+        String(live?.live_id || "").trim()
+      ])
+    );
+    const liveNumbers = (Array.isArray(songs) ? songs : [])
+      .filter((song) => getSongYear(song?.sing_day) === normalizedYear)
+      .map((song) => getLiveIdNumber(liveIdByVideoId.get(getVideoId(song?.sing_url))))
+      .filter((liveNumber) => liveNumber > 0);
+
+    const startMarker = `${normalizedYear}年の歌枠はじめ`;
+    (Array.isArray(lives) ? lives : []).forEach((live) => {
+      if (!String(live?.live_text || "").includes(startMarker)) return;
+      const liveNumber = getLiveIdNumber(live?.live_id);
+      if (liveNumber > 0) liveNumbers.push(liveNumber);
+    });
+
+    if (!liveNumbers.length) return null;
+    return {
+      first: Math.min(...liveNumbers),
+      last: Math.max(...liveNumbers)
+    };
+  };
+
+  const aggregateSongsByYear = ({ year, music, lives, songs }) => {
+    const normalizedYear = Number(year);
+    const liveRange = getYearLiveRange(normalizedYear, lives, songs);
+    const songStats = new Map();
+    if (!liveRange) return songStats;
+
+    const songMasterByTitle = new Map(
+      (Array.isArray(songs) ? songs : [])
+        .filter((song) => getSongYear(song?.sing_day) === normalizedYear)
+        .map((song) => [String(song?.song_title || "").trim(), song])
+    );
+
+    (Array.isArray(music) ? music : [])
+      .filter((live) => {
+        const liveNumber = getLiveIdNumber(live?.live_id);
+        return liveNumber >= liveRange.first && liveNumber <= liveRange.last;
+      })
+      .forEach((live) => {
+        (Array.isArray(live?.songs) ? live.songs : []).forEach((song) => {
+          const title = String(song?.title || "").trim();
+          if (!title) return;
+
+          const masterSong = songMasterByTitle.get(title);
+          const current = songStats.get(title) || {
+            song_title: title,
+            singer_name: song?.singer || "",
+            sing_count: 0,
+            sing_url: "",
+            sing_day: ""
+          };
+          current.sing_count += 1;
+          current.sing_url = String(song?.url || "").trim();
+          current.sing_day = masterSong?.sing_day || current.sing_day;
+          songStats.set(title, current);
+        });
+      });
+
+    return songStats;
+  };
+
   const resetSubpanelScroll = () => {
     if (subpanelPanel) {
       subpanelPanel.scrollTop = 0;
@@ -609,54 +676,12 @@
         loadLiveData(),
         loadSongData(),
       ]);
-      const liveIdByVideoId = new Map(
-        lives.map((live) => [getVideoId(live?.url), String(live?.live_id || "").trim()])
-      );
-      const liveIdsWith2026Songs = new Set(
+      const songStats = aggregateSongsByYear({
+        year: 2026,
+        music,
+        lives,
         songs
-          .filter((song) => getSongYear(song?.sing_day) === 2026)
-          .map((song) => liveIdByVideoId.get(getVideoId(song?.sing_url)))
-          .filter(Boolean)
-      );
-      const liveNumbersWith2026Songs = [...liveIdsWith2026Songs]
-        .map(getLiveIdNumber)
-        .filter((liveNumber) => liveNumber > 0);
-      const first2026LiveNumber = liveNumbersWith2026Songs.length
-        ? Math.min(...liveNumbersWith2026Songs)
-        : 0;
-      const last2026LiveNumber = liveNumbersWith2026Songs.length
-        ? Math.max(...liveNumbersWith2026Songs)
-        : 0;
-
-      const songStats = new Map();
-      const songMasterByTitle = new Map(
-        songs
-          .filter((song) => getSongYear(song?.sing_day) === 2026)
-          .map((song) => [String(song?.song_title || "").trim(), song])
-      );
-      music
-        .filter((live) => {
-          const liveNumber = getLiveIdNumber(live?.live_id);
-          return liveNumber >= first2026LiveNumber && liveNumber <= last2026LiveNumber;
-        })
-        .forEach((live) => {
-          (live?.songs || []).forEach((song) => {
-            const title = String(song?.title || "").trim();
-            if (!title) return;
-
-            const current = songStats.get(title) || {
-              song_title: title,
-              singer_name: song?.singer || "",
-              sing_count: 0,
-              sing_url: "",
-              sing_day: "",
-            };
-            current.sing_count += 1;
-            current.sing_url = String(song?.url || "").trim();
-            current.sing_day = songMasterByTitle.get(title)?.sing_day || "";
-            songStats.set(title, current);
-          });
-        });
+      });
 
       const rankedSongs = [...songStats.values()]
         .sort((a, b) => {
